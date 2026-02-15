@@ -1,0 +1,68 @@
+{
+  "questions": [
+    {
+      "id": "FF1",
+      "question": "We asked 100 students… Name something Bethune-Cookman students are always arguing about.",
+      "answers": [
+        { "text": "Money", "points": 30 },
+        { "text": "Cafe Food", "points": 18 },
+        { "text": "Housing", "points": 16 },
+        { "text": "Parking", "points": 12 },
+        { "text": "FAMU", "points": 10 },
+        { "text": "Greek Life", "points": 8 },
+        { "text": "The Band", "points": 6 }
+      ]
+    },
+    {
+      "id": "FF2",
+      "question": "Name a reason a student might miss an 8 a.m. class.",
+      "answers": [
+        { "text": "Overslept", "points": 38 },
+        { "text": "Mental Health Day", "points": 27 },
+        { "text": "Using one of my 3 absences", "points": 18 },
+        { "text": "Party", "points": 10 },
+        { "text": "Work", "points": 5 },
+        { "text": "Practice", "points": 2 }
+      ]
+    },
+    {
+      "id": "FF3",
+      "question": "Name your favorite BCU stroll songs. (Double Points)",
+      "answers": [
+        { "text": "Nasty Song", "points": 96 },
+        { "text": "Shake Dat Monkey", "points": 72 },
+        { "text": "Lick", "points": 58 },
+        { "text": "Wipe Me Down", "points": 41 },
+        { "text": "Set It Off", "points": 27 },
+        { "text": "Teco", "points": 18 },
+        { "text": "Snatchin", "points": 11 },
+        { "text": "DHATT", "points": 6 }
+      ]
+    },
+    {
+      "id": "FF4",
+      "question": "Name your favorite BCU chants.",
+      "answers": [
+        { "text": "Hail Wildcats", "points": 47 },
+        { "text": "Get Fyed Up", "points": 33 },
+        { "text": "Do It", "points": 21 },
+        { "text": "Let's Go Wildcats", "points": 14 },
+        { "text": "I Want That What (Big Ole)", "points": 8 },
+        { "text": "I'm So BCU", "points": 4 }
+      ]
+    },
+    {
+      "id": "FF5",
+      "question": "We asked 100 students… Name a Bethune-Cookman tradition. (Triple Points)",
+      "answers": [
+        { "text": "Fried Chicken Wednesday", "points": 135 },
+        { "text": "Business Professional Wednesday", "points": 98 },
+        { "text": "Alma Mater", "points": 76 },
+        { "text": "Fried Fish Friday", "points": 54 },
+        { "text": "The Classic", "points": 33 },
+        { "text": "Prayer before every event", "points": 19 },
+        { "text": "Being discreet", "points": 10 }
+      ]
+    }
+  ]
+}

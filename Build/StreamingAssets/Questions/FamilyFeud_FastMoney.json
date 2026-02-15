@@ -1,0 +1,67 @@
+{
+  "questions": [
+    {
+      "id": "FM1",
+      "question": "Name something you bring to the beach.",
+      "answers": [
+        { "text": "Towel", "points": 38 },
+        { "text": "Sunscreen", "points": 32 },
+        { "text": "Chair", "points": 22 },
+        { "text": "Water or Snacks", "points": 18 },
+        { "text": "Umbrella", "points": 14 },
+        { "text": "Family or Friends", "points": 8 }
+      ]
+    },
+    {
+      "id": "FM2",
+      "question": "What is something people do right after they wake up?",
+      "answers": [
+        { "text": "Check their phone", "points": 40 },
+        { "text": "Use the toilet", "points": 34 },
+        { "text": "Brush their teeth", "points": 30 },
+        { "text": "Shower", "points": 22 },
+        { "text": "Eat breakfast", "points": 16 },
+        { "text": "Make their bed", "points": 8 }
+      ]
+    },
+    {
+      "id": "FM3",
+      "question": "Name something you'll find in a dorm room.",
+      "answers": [
+        { "text": "Mini fridge", "points": 38 },
+        { "text": "Microwave", "points": 34 },
+        { "text": "Snacks", "points": 28 },
+        { "text": "LED lights", "points": 22 },
+        { "text": "Laundry basket", "points": 18 },
+        { "text": "Posters", "points": 14 },
+        { "text": "PlayStation", "points": 10 },
+        { "text": "Books", "points": 6 }
+      ]
+    },
+    {
+      "id": "FM4",
+      "question": "Name a place on campus students spend too much time.",
+      "answers": [
+        { "text": "Dorm", "points": 42 },
+        { "text": "Starbucks", "points": 32 },
+        { "text": "Library", "points": 26 },
+        { "text": "Joe Harris", "points": 20 },
+        { "text": "Nursing Building", "points": 14 },
+        { "text": "Auditions", "points": 8 }
+      ]
+    },
+    {
+      "id": "FM5",
+      "question": "Finish this sentence: I'm going to this service event, it's run by ____.",
+      "answers": [
+        { "text": "Student Activities Board", "points": 36 },
+        { "text": "Progressive Black Men", "points": 32 },
+        { "text": "Black Gentlemen Society", "points": 32 },
+        { "text": "Phi Beta Sigma", "points": 26 },
+        { "text": "Gamma Sig", "points": 22 },
+        { "text": "Sistuhs", "points": 18 },
+        { "text": "Circle K International", "points": 14 }
+      ]
+    }
+  ]
+}
