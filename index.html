@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Family Feud WebGL</title>
+
+    <style>
+        /* =============================
+           GLOBAL
+        ============================= */
+        html, body {
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            font-family: Arial, Helvetica, sans-serif;
+            background: linear-gradient(135deg, #7a0019, #f2b705);
+        }
+
+        /* =============================
+           GAME CONTAINER
+        ============================= */
+        #game-container {
+            width: 100%;
+            height: 100%;
+        }
+
+        iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+            background: transparent;
+        }
+
+        /* =============================
+           FLOATING MANUAL BUTTON
+        ============================= */
+        .manual-button {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background: linear-gradient(135deg, #f2b705, #ffffff);
+            color: #000;
+            padding: 14px 18px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 14px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+            z-index: 1000;
+        }
+
+        .manual-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 12px 26px rgba(0, 0, 0, 0.45);
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- GAME -->
+    <div id="game-container">
+        <iframe src="Build/index.html"></iframe>
+    </div>
+
+    <!-- MANUAL BUTTON -->
+    <a 
+        class="manual-button"
+        href="Family_Feud_Game_Manual.pdf"
+        target="_blank"
+    >
+        📘 Game Manual
+    </a>
+
+</body>
+</html>
